@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" role="img" aria-label="8557 contributions in the last year, 50 public repositories, 42 stars.">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" role="img" aria-label="8765 contributions in the last year, 50 public repositories, 42 stars.">
 <style>
   text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; font-size: 13px; }
   .p { fill: #8250df; } .k { fill: #656d76; } .v { fill: #1f2328; } .s { fill: #656d76; font-size: 11px; }
@@ -8,10 +8,10 @@
 </style>
 <rect x="0.5" y="0.5" width="879" height="195" rx="10" fill="#ffffff" stroke="#d0d7de"/>
 <text x="34" y="40" class="p">$ living-world stats --npc alan</text>
-<text x="34" y="66" class="k">contributions</text><text x="160" y="66" class="v">8,557</text>
+<text x="34" y="66" class="k">contributions</text><text x="160" y="66" class="v">8,765</text>
 <text x="215" y="66" class="s">last 12 months</text>
-<text x="34" y="86" class="k">commits</text><text x="160" y="86" class="v">7,769</text>
-<text x="34" y="106" class="k">pull requests</text><text x="160" y="106" class="v">320</text>
+<text x="34" y="86" class="k">commits</text><text x="160" y="86" class="v">7,924</text>
+<text x="34" y="106" class="k">pull requests</text><text x="160" y="106" class="v">349</text>
 <text x="34" y="126" class="k">public repos</text><text x="160" y="126" class="v">50</text>
 <text x="188" y="126" class="s">42 stars</text>
 <rect class="bar" style="animation-delay:0.000s" x="470.0" y="107.0" width="5.2" height="1.0" rx="1" fill="#1a7f37" opacity="0.25"/>
@@ -65,18 +65,18 @@
 <rect class="bar" style="animation-delay:0.576s" x="817.1" y="81.9" width="5.2" height="26.1" rx="1" fill="#1a7f37" opacity="0.64"/>
 <rect class="bar" style="animation-delay:0.588s" x="824.3" y="72.3" width="5.2" height="35.7" rx="1" fill="#1a7f37" opacity="0.72"/>
 <rect class="bar" style="animation-delay:0.600s" x="831.5" y="34.0" width="5.2" height="74.0" rx="1" fill="#1a7f37" opacity="1.00"/>
-<rect class="bar" style="animation-delay:0.612s" x="838.8" y="80.8" width="5.2" height="27.2" rx="1" fill="#1a7f37" opacity="0.65"/>
+<rect class="bar" style="animation-delay:0.612s" x="838.8" y="72.4" width="5.2" height="35.6" rx="1" fill="#1a7f37" opacity="0.71"/>
 <text x="470" y="126" class="s">weekly activity · last 52 weeks</text>
 <clipPath id="lb"><rect x="34" y="152" width="812" height="6" rx="3"/></clipPath><g clip-path="url(#lb)">
-<rect x="34.0" y="152" width="579.4" height="6" fill="#7355dd" opacity=".85"/>
-<rect x="613.4" y="152" width="112.6" height="6" fill="#355570" opacity=".85"/>
-<rect x="726.0" y="152" width="65.4" height="6" fill="#3178c6" opacity=".85"/>
-<rect x="791.4" y="152" width="29.7" height="6" fill="#dea584" opacity=".85"/>
-<rect x="821.0" y="152" width="25.0" height="6" fill="#F05138" opacity=".85"/>
+<rect x="34.0" y="152" width="566.4" height="6" fill="#7355dd" opacity=".85"/>
+<rect x="600.4" y="152" width="115.0" height="6" fill="#355570" opacity=".85"/>
+<rect x="715.4" y="152" width="63.6" height="6" fill="#3178c6" opacity=".85"/>
+<rect x="779.1" y="152" width="42.6" height="6" fill="#dea584" opacity=".85"/>
+<rect x="821.7" y="152" width="24.3" height="6" fill="#F05138" opacity=".85"/>
 </g>
-<circle cx="38" cy="172" r="4" fill="#7355dd" opacity=".85"/><text x="48" y="176" class="s">C# 68%</text>
-<circle cx="116" cy="172" r="4" fill="#355570" opacity=".85"/><text x="126" y="176" class="s">GDScript 13%</text>
+<circle cx="38" cy="172" r="4" fill="#7355dd" opacity=".85"/><text x="48" y="176" class="s">C# 67%</text>
+<circle cx="116" cy="172" r="4" fill="#355570" opacity=".85"/><text x="126" y="176" class="s">GDScript 14%</text>
 <circle cx="236" cy="172" r="4" fill="#3178c6" opacity=".85"/><text x="246" y="176" class="s">TypeScript 8%</text>
-<circle cx="363" cy="172" r="4" fill="#dea584" opacity=".85"/><text x="373" y="176" class="s">Rust 4%</text>
+<circle cx="363" cy="172" r="4" fill="#dea584" opacity=".85"/><text x="373" y="176" class="s">Rust 5%</text>
 <circle cx="448" cy="172" r="4" fill="#F05138" opacity=".85"/><text x="458" y="176" class="s">Swift 3%</text>
 </svg>
