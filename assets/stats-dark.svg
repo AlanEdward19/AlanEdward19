@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" role="img" aria-label="8771 contributions in the last year, 50 public repositories, 42 stars.">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" role="img" aria-label="8768 contributions in the last year, 50 public repositories, 42 stars.">
 <style>
   text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; font-size: 13px; }
   .p { fill: #d2a8ff; } .k { fill: #7d8590; } .v { fill: #e6edf3; } .s { fill: #7d8590; font-size: 11px; }
@@ -8,9 +8,9 @@
 </style>
 <rect x="0.5" y="0.5" width="879" height="195" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="34" y="40" class="p">$ living-world stats --npc alan</text>
-<text x="34" y="66" class="k">contributions</text><text x="160" y="66" class="v">8,771</text>
+<text x="34" y="66" class="k">contributions</text><text x="160" y="66" class="v">8,768</text>
 <text x="215" y="66" class="s">last 12 months</text>
-<text x="34" y="86" class="k">commits</text><text x="160" y="86" class="v">7,930</text>
+<text x="34" y="86" class="k">commits</text><text x="160" y="86" class="v">7,928</text>
 <text x="34" y="106" class="k">pull requests</text><text x="160" y="106" class="v">349</text>
 <text x="34" y="126" class="k">public repos</text><text x="160" y="126" class="v">50</text>
 <text x="188" y="126" class="s">42 stars</text>
